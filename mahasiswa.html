@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabel Mahasiswa</title>
+
+<style>
+body {
+    padding: 21px;
+    background-color: azure;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+caption {
+    padding: 15px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: pink;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* 🔥 RESPONSIF BENERAN (STACK) */
+@media screen and (max-width: 600px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 10px;
+        background: white;
+        border: 1px solid #ccc;
+        padding: 10px;
+    }
+
+    td {
+        position: relative;
+        padding-left: 50%;
+        border: none;
+        border-bottom: 1px solid #ddd;
+    }
+
+    td:before {
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+    }
+
+    td:nth-of-type(1)::before { content: "Nama"; }
+    td:nth-of-type(2)::before { content: "Prodi"; }
+    td:nth-of-type(3)::before { content: "Semester"; }
+}
+</style>
+
+</head>
+
+<body>
+
+<table>
+    <caption>Tabel Mahasiswa</caption>
+
+    <thead>
+        <tr>
+            <th>Nama</th>
+            <th>Prodi</th>
+            <th>Semester</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Indy</td>
+            <td>Teknik Informatika</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>Wulan</td>
+            <td>Teknik Informatika</td>
+            <td>2</td>
+        </tr>
+    </tbody>
+
+</table>
+
+</body>
+</html>
